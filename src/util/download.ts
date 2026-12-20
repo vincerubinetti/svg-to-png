@@ -1,6 +1,9 @@
 import { BlobReader, BlobWriter, ZipWriter } from "@zip.js/zip.js";
+import z from "zod";
 
 export type Format = "png" | "jpeg" | "webp";
+
+export const formatSchema = z.enum(["png", "jpeg", "webp"]);
 
 type Download = {
   canvas: HTMLCanvasElement;
