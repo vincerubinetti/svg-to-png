@@ -20,7 +20,8 @@ export default function TextBox({
   return (
     <Component
       className={clsx(
-        "min-h-10 rounded-md border border-gray p-2 hover:border-theme",
+        "min-h-10 min-w-10 rounded-md border border-gray p-2 hover:border-theme",
+        Component === "input" && "leading-none",
         Component === "textarea" && "font-mono",
         className,
       )}

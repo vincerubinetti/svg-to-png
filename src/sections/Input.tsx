@@ -144,7 +144,7 @@ export default function Input() {
                       {image.specified.width || "-"} ×{" "}
                       {image.specified.height || "-"}
                     </dd>
-                    <dt>Specified size (px)</dt>
+                    <dt>Absolute size (px)</dt>
                     <dd>
                       {formatNumber(image.absolute.width || undefined)} ×{" "}
                       {formatNumber(image.absolute.height || undefined)}

@@ -23,7 +23,7 @@ export default function NumberBox({
   return (
     <NumberField.Root
       className={clsx(
-        "relative flex min-h-10 items-center rounded-md border border-gray tabular-nums hover:border-theme",
+        "relative flex min-h-10 min-w-10 rounded-md border border-gray tabular-nums hover:border-theme",
         className,
       )}
       min={min}
@@ -36,7 +36,7 @@ export default function NumberBox({
         if (value !== null) onChange(value);
       }}
     >
-      <NumberField.Input className="p-2 pr-6" {...props} />
+      <NumberField.Input className="p-2 pr-6 leading-none" {...props} />
       <div className="absolute inset-y-0 right-0 grid grid-rows-3 text-xs *:w-6">
         <NumberField.Increment
           render={
